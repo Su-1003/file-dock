@@ -11,7 +11,6 @@
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-F59E0B" alt="MIT License" /></a>
     <img src="https://img.shields.io/badge/Zero%20Dependencies-Pure%20Node.js-10B981" alt="Zero Dependencies" />
-    <a href="https://github.com/Su-1003/file-dock/stargazers"><img src="https://img.shields.io/github/stars/Su-1003/file-dock?style=flat&color=0EA5E9" alt="GitHub Stars" /></a>
   </p>
   <p>
     <a href="README.md">English</a> | <strong>简体中文</strong>
