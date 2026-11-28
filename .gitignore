@@ -1,0 +1,7 @@
+*.bak*
+.vscode/
+node_modules/
+.DS_Store
+Thumbs.db
+plugin_data/
+tmp/
