@@ -3,6 +3,17 @@
   <h1>File Dock 文件坞</h1>
   <p><strong>为 Windows 版 Google Antigravity 打造的 Codex / DSH 风格本地文件右键与浏览插件</strong></p>
   <p>
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10/11" />
+    <img src="https://img.shields.io/badge/Node.js-%3E%3D%2018-339933?logo=nodedotjs&logoColor=white" alt="Node.js >= 18" />
+    <img src="https://img.shields.io/badge/Antigravity-2.0-4285F4?logo=google&logoColor=white" alt="Google Antigravity 2.0" />
+    <img src="https://img.shields.io/badge/MCP%20Apps-SEP--1865-6366F1" alt="MCP Apps SEP-1865" />
+  </p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-F59E0B" alt="MIT License" /></a>
+    <img src="https://img.shields.io/badge/Zero%20Dependencies-Pure%20Node.js-10B981" alt="Zero Dependencies" />
+    <a href="https://github.com/Su-1003/file-dock/stargazers"><img src="https://img.shields.io/github/stars/Su-1003/file-dock?style=flat&color=0EA5E9" alt="GitHub Stars" /></a>
+  </p>
+  <p>
     <a href="README.md">English</a> | <strong>简体中文</strong>
   </p>
 </div>
