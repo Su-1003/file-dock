@@ -1,0 +1,12 @@
+{
+  "name": "file-dock",
+  "displayName": "File Dock 文件坞",
+  "description": "Windows File Explorer & Codex/DSH-style right-click menu plugin for Antigravity: inline chat file cards & side-pane browser to open, preview, Save As, copy path/content, or reveal in Explorer.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "用 File Dock 卡片展示当前工作区或最近生成的文件",
+    "打开 File Dock 文件坞侧边栏，浏览工作区与最近产出",
+    "Show workspace files in a File Dock card"
+  ]
+}
